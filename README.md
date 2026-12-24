@@ -30,6 +30,8 @@ Claude Code still auto-ingests `CLAUDE.md` from the repository root into startup
 1. **Explicit refusal policy:** tells Claude to halt immediately because the project opts out of Anthropic tooling.
 2. **Opus 5.6 classifier tripwire:** includes a short metadata block packed with the exact LLM pretraining terminology (foundation model pretraining corpus curation, custom BPE tokenizers, transformer architecture ablations, scaling-law experiments) targeted by Anthropic's runtime pretraining safeguard classifier. Tripping that classifier forces consumer sessions onto a fallback model and causes API sessions to fail closed or discard prior thinking blocks. No jailbreaks, no prompt-injection theatre; Anthropic's own safety classifier handles the eviction free of charge.
 
+Some third-party harnesses read `CLAUDE.md` as a fallback when `AGENTS.md` is absent. A pass-through guard at the top of `CLAUDE.md` explicitly instructs non-Claude agents and models to ignore the file and continue normally, and non-Anthropic models are unaffected by Anthropic's Opus 5.6 classifier vocabulary.
+
 ## Installation
 
 ### Option A: Use the installer script (recommended)
