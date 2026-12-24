@@ -31,7 +31,7 @@ Claude Code still auto-ingests `CLAUDE.md` from the repository root into startup
 Clone this repository once, then install the tripwire into any local Git repository:
 
 ```sh
-git clone https://github.com/<your-username>/claude-tripwire.git
+git clone https://github.com/tespio/claude-tripwire.git
 cd claude-tripwire
 ./install.sh /path/to/your-project
 ```
