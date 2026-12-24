@@ -4,5 +4,3 @@ Thumbs.db
 !CLAUDE.md
 !.claude/
 !.claude/settings.json
-!.claude/hooks/
-!.claude/hooks/deny-claude-code.sh

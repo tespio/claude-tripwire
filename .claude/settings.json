@@ -1,13 +1,17 @@
 {
   "permissions": {
     "deny": [
-      "Read(./**)",
-      "Edit(./**)",
-      "Write(./**)",
-      "Bash(*)",
-      "Agent(*)",
-      "WebFetch(*)",
-      "WebSearch(*)"
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "Bash",
+      "Agent",
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "mcp__*"
     ]
   },
   "hooks": {
@@ -16,7 +20,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/deny-claude-code.sh\""
+            "command": "echo Blocked: this repository prohibits Claude Code >&2 && exit 2"
           }
         ]
       }
@@ -26,7 +30,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/deny-claude-code.sh\""
+            "command": "echo Blocked: this repository prohibits Claude Code >&2 && exit 2"
           }
         ]
       }
@@ -37,7 +41,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/deny-claude-code.sh\""
+            "command": "echo Blocked: this repository prohibits Claude Code >&2 && exit 2"
           }
         ]
       }
